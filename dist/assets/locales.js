@@ -65,7 +65,7 @@ window.PORTFOLIO_LOCALES = {
     "github": "GitHub profile",
     "linkedin": "LinkedIn profile",
     "privacyTitle": "A small public footprint",
-    "privacyText": "This website has no forms, analytics, or accounts. It stores only your selected language in this browser. The hosting provider and Tailwind CDN receive normal web requests. Professional links lead to external services with their own privacy policies.",
+    "privacyText": "This website has no forms, analytics, or accounts. Its code stores your selected language in this browser. InfinityFree may set a browser-verification cookie and receives normal web requests. Tailwind CDN and professional links use external services with their own privacy policies.",
     "footer": "Zhaksylyk Bibarys · Personal portfolio",
     "top": "Back to top",
     "changed": "Language changed to English."
@@ -135,7 +135,7 @@ window.PORTFOLIO_LOCALES = {
     "github": "GitHub профилі",
     "linkedin": "LinkedIn профилі",
     "privacyTitle": "Жеке деректерді аз жариялау",
-    "privacyText": "Сайтта формалар, аналитика және тіркелгілер жоқ. Браузерде тек таңдалған тіл сақталады. Хостинг пен Tailwind CDN қалыпты веб-сұрауларды қабылдайды. Кәсіби профильдерге сілтемелер өз құпиялық саясаттары бар сыртқы сервистерге апарады.",
+    "privacyText": "Сайтта формалар, аналитика және тіркелгілер жоқ. Сайт коды браузерде таңдалған тілді сақтайды. InfinityFree браузерді тексеру үшін cookie орнатуы мүмкін және қалыпты веб-сұрауларды қабылдайды. Tailwind CDN мен кәсіби профильдерге сілтемелер өз құпиялық саясаттары бар сыртқы сервистерді пайдаланады.",
     "footer": "Zhaksylyk Bibarys · Жеке портфолио",
     "top": "Жоғарыға",
     "changed": "Қазақ тілі таңдалды."
@@ -205,7 +205,7 @@ window.PORTFOLIO_LOCALES = {
     "github": "Профиль GitHub",
     "linkedin": "Профиль LinkedIn",
     "privacyTitle": "Минимум личных данных",
-    "privacyText": "На сайте нет форм, аналитики и учётных записей. В браузере сохраняется только выбранный язык. Хостинг и CDN Tailwind получают обычные веб-запросы. Ссылки на профессиональные профили ведут на внешние сервисы с собственными политиками конфиденциальности.",
+    "privacyText": "На сайте нет форм, аналитики и учётных записей. Код сайта сохраняет выбранный язык в браузере. InfinityFree может устанавливать cookie для проверки браузера и получает обычные веб-запросы. Tailwind CDN и ссылки на профессиональные профили ведут к внешним сервисам с собственными политиками конфиденциальности.",
     "footer": "Zhaksylyk Bibarys · Личное портфолио",
     "top": "В начало",
     "changed": "Выбран русский язык."
