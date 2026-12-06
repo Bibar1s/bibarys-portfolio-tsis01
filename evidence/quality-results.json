@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T13:43:59.092Z",
+  "date": "2026-12-06T14:14:16.732Z",
   "TC25": {
     "contextPreserved": true,
     "result": "PASS",
@@ -13,7 +13,7 @@
     },
     {
       "file": "assets/locales.js",
-      "bytes": 16399
+      "bytes": 16413
     },
     {
       "file": "assets/mark.svg",
@@ -29,10 +29,10 @@
     },
     {
       "file": "index.html",
-      "bytes": 11084
+      "bytes": 11116
     }
   ],
-  "totalLocalBytes": 43887,
+  "totalLocalBytes": 43933,
   "palette": [
     {
       "name": "Body ink",

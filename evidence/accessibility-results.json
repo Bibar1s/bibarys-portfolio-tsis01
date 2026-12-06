@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06T14:10:17.155Z",
+  "date": "2026-12-06T14:13:29.753Z",
   "browser": "158.0.4370.61",
   "axeVersion": "4.14.1",
   "scope": "Local automated WCAG 2.1 A/AA rules; not a conformance certificate or human usability test.",
@@ -1752,7 +1752,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s\" rel=\"noreferrer\">View my GitHub profile</a>",
+              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s/bibarys-portfolio-tsis01\" rel=\"noreferrer\">View portfolio source</a>",
               "target": [
                 "a[data-i18n=\"projectLink\"]"
               ],
@@ -4130,7 +4130,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s\" rel=\"noreferrer\">GitHub профилімді ашу</a>",
+              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s/bibarys-portfolio-tsis01\" rel=\"noreferrer\">Портфолионың бастапқы коды</a>",
               "target": [
                 "a[data-i18n=\"projectLink\"]"
               ],
@@ -6508,7 +6508,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s\" rel=\"noreferrer\">Открыть мой профиль GitHub</a>",
+              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s/bibarys-portfolio-tsis01\" rel=\"noreferrer\">Исходный код портфолио</a>",
               "target": [
                 "a[data-i18n=\"projectLink\"]"
               ],
@@ -8886,7 +8886,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s\" rel=\"noreferrer\">View my GitHub profile</a>",
+              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s/bibarys-portfolio-tsis01\" rel=\"noreferrer\">View portfolio source</a>",
               "target": [
                 "a[data-i18n=\"projectLink\"]"
               ],
@@ -11264,7 +11264,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s\" rel=\"noreferrer\">GitHub профилімді ашу</a>",
+              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s/bibarys-portfolio-tsis01\" rel=\"noreferrer\">Портфолионың бастапқы коды</a>",
               "target": [
                 "a[data-i18n=\"projectLink\"]"
               ],
@@ -13642,7 +13642,7 @@
               "all": [],
               "none": [],
               "impact": "serious",
-              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s\" rel=\"noreferrer\">Открыть мой профиль GitHub</a>",
+              "html": "<a data-i18n=\"projectLink\" class=\"text-link\" href=\"https://github.com/Bibar1s/bibarys-portfolio-tsis01\" rel=\"noreferrer\">Исходный код портфолио</a>",
               "target": [
                 "a[data-i18n=\"projectLink\"]"
               ],

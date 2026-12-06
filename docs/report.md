@@ -2,7 +2,7 @@
 
 Zhaksylyk Bibarys | KBTU | Information Systems | Prepared 6 December 2026
 
-Status: working local implementation and engineering pack; not a claim of completed launch or final submission. Hosting account, public repository, supervision, another-person testing and final reflection remain to be completed. All personal claims are based on information supplied by the student. Review all translations personally before publishing. The website contains Kazakh, Russian and English; report prose and code identifiers are English.
+Status: working local implementation and engineering pack; not a claim of completed launch or final submission. The public source repository is available at https://github.com/Bibar1s/bibarys-portfolio-tsis01. InfinityFree hosting, supervision, another-person testing and final reflection remain to be completed. All personal claims are based on information supplied by the student. Review all translations personally before publishing. The website contains Kazakh, Russian and English; report prose and code identifiers are English.
 
 ## T1. Requirements baseline and Agile plan
 
@@ -98,7 +98,7 @@ Definition of ready: facts/source and acceptance criterion known; dependencies r
 | CP-04 | Executed tests, defects, accessibility and AI review | PENDING - local automated results exist; human/supervision review absent. |
 | CP-05 | HTTPS URL, final commit, evidence and demonstration | PENDING - no hosting account or public URL yet. |
 
-Actual clarification log, 6 December 2026: student confirmed no existing InfinityFree account or public repository; selected GitHub/LinkedIn as contact; supplied both URLs. Tracking parameters were removed from LinkedIn. This is user clarification, not teacher approval. No checkpoint approval has been fabricated.
+Actual clarification log, 6 December 2026: student initially confirmed no existing InfinityFree account or public repository; selected GitHub/LinkedIn as contact; supplied both URLs. Later the student selected the bold animated design and authorized GitHub publication. A public source repository was created and populated on 6 December 2026; website hosting remains pending. Tracking parameters were removed from LinkedIn. This is user clarification, not teacher approval. No checkpoint approval has been fabricated.
 
 ## T2. Content, privacy and ethics
 
@@ -417,6 +417,7 @@ Scope: requirements-to-test traceability, semantic content, every locale, naviga
 | TC-26 | AC-14 | Reduced motion disables reveals and cancels motion after preference changes. | PASS Edge + Chrome |
 | TC-27 | AC-08, AC-14 | Scroll to page end; progress fills and Contact is the only current nav item. | PASS after bottom-of-page correction; initial failure preserved |
 | TC-28 | AC-11 | Block motion.js; text remains visible and language switching still works. | PASS Edge + Chrome |
+| TC-29 | AC-14 | Run axe-core WCAG 2.1 A/AA automated rules in all three locales at 375px and 1440px. | Six local scans: zero reported violations after correcting the wordmark accessible name; contrast/manual review remains incomplete |
 
 Every AC-01 through AC-18 has a test mapping above. A partial pass does not make the whole criterion pass: AC-09 awaits external-link verification; AC-13/14 await human accessibility/usability work; AC-15 awaits HTTPS; AC-16 awaits hosted performance; AC-18 awaits launch. Preserve failed runs and corrective commits rather than overwriting their history.
 
@@ -449,11 +450,13 @@ Security outcome: scoped controls are implemented; the hosted security gate rema
 
 Accepted review improvements: preserve critical layout locally for CDN failure (TC-15), hide unavailable language controls when scripts fail (TC-16), catch denied/unsupported browser storage (TC-13/14), and remove LinkedIn tracking parameters (TC-09). Evidence shows local behavior, not teacher acceptance. The bold design refresh exposed a real active-navigation defect: a short final Contact section could not reach the sticky-header threshold, leaving Direction highlighted at the bottom. The controller now selects the final section when the document end is reached. TC-27 verifies the correction and evidence/design-refresh-initial-failure.json preserves the failed run. Screen-reader, human translation review, hosted performance and public security checks remain open defects/gates rather than invented passes.
 
+Additional automated accessibility review used axe-core across all locales and desktop/mobile sizes. It found a label-content-name-mismatch in the ZB wordmark. The accessible label now includes the visible text (ZB.) and the full supplied name. The initial failure and corrected six-scan results are preserved in evidence/accessibility-initial-failure.json and accessibility-results.json. Axe leaves color-contrast review incomplete because of decorative pseudo-elements; measured palette ratios and human review are still needed. Zero automated violations is not a WCAG conformance claim.
+
 ## T7. Repository, AI workflow and agentic code review
 
 ### 7.1 Repository and README
 
-02_Source is an initialized local Git repository with meaningful implementation/evidence commits. No remote repository has been created. The local author email uses a non-deliverable example.invalid placeholder to avoid guessing a private email; replace it with your GitHub-provided no-reply email for future commits. README.md supplies purpose, stack, local run/test commands, deployment boundary, content source/limitations and an AI-workflow description. AGENTS.md supplies scope, file map, commands, privacy constraints and acceptance conventions. THIRD_PARTY_NOTICES.md records Tailwind reuse and license references. Do not publish personal account credentials or hidden workspace material.
+02_Source is the original local Git repository with meaningful implementation/evidence commits. A privacy-filtered public publication checkout is available at https://github.com/Bibar1s/bibarys-portfolio-tsis01, with source, draft reports, rendered diagrams and safe test evidence. The original raw prompt and identifier-bearing local history remain private; see GitHub-Public/PUBLICATION.md. The local author email uses a non-deliverable example.invalid placeholder to avoid guessing a private email; replace it with your GitHub-provided no-reply email for future commits. README.md supplies purpose, stack, local run/test commands, deployment boundary, content source/limitations and an AI-workflow description. AGENTS.md supplies scope, file map, commands, privacy constraints and acceptance conventions. THIRD_PARTY_NOTICES.md records Tailwind reuse and license references. Do not publish personal account credentials or hidden workspace material.
 
 ### 7.2 AI workflow and six-exchange evidence
 
@@ -512,7 +515,7 @@ htdocs/
 | --- | --- |
 | Hosting / subdomain | PENDING - free InfinityFree account not yet created |
 | Public HTTPS URL | PENDING - no deployment performed |
-| Public repository URL | PENDING - GitHub profile exists, repository not yet created |
+| Public repository URL | https://github.com/Bibar1s/bibarys-portfolio-tsis01 - source publication verified; InfinityFree launch remains pending |
 | Local source commit | See 04_Demo.txt and git log; not a launched release |
 | Launch date and timezone | PENDING - enter actual Asia/Qyzylorda time and UTC if useful |
 | Hosted all-language desktop/mobile screenshots | PENDING - current screenshots are LOCAL ONLY |

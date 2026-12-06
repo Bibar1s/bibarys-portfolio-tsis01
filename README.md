@@ -40,16 +40,16 @@ Create free InfinityFree hosting and an available free subdomain. Upload only th
 
 ## Evidence and current limitations
 
-InfinityFree hosting and website deployment remain pending. This public repository publishes the source and draft engineering artifacts; see PUBLICATION.md for evidence and privacy boundaries. Contact links use the supplied GitHub/LinkedIn profiles; manual destination review is still needed. Specific olympiad results, formal extracurricular participation, study year and the official school name remain unconfirmed. The portfolio lists outside-course interests and makes no club-membership claim. All translations need fluent human review. WCAG 2.1 AA is a target, not certified conformance. Human testing, supervision checkpoints, hosted HTTPS/performance checks and a final 400-600 word personal reflection remain pending.
+The source and safe engineering artifacts are published at https://github.com/Bibar1s/bibarys-portfolio-tsis01. InfinityFree hosting and website deployment remain pending. Contact links use the supplied GitHub/LinkedIn profiles; manual destination review is still needed. Specific olympiad results, formal extracurricular participation, study year and the official school name remain unconfirmed. The portfolio lists outside-course interests and makes no club-membership claim. All translations need fluent human review. WCAG 2.1 AA is a target, not certified conformance. Human testing, supervision checkpoints, hosted HTTPS/performance checks and a final 400-600 word personal reflection remain pending.
 
 Tailwind browser CDN 4.1.18 is the requested classroom stack. Tailwind documents this runtime CDN as development-only; it adds third-party JavaScript and compilation overhead. Local CSS is the robust fallback. Consider compiled local Tailwind CSS for a later production release after agreeing the stack change.
 
 ## Git and release
 
-Privacy-filtered publication checkout prepared for https://github.com/Bibar1s/bibarys-portfolio-tsis01. Original local history is retained privately; see PUBLICATION.md. Create an empty GitHub repository after privacy review, then run:
+Original local repository initialized. A separate privacy-filtered publication checkout is pushed to https://github.com/Bibar1s/bibarys-portfolio-tsis01; use that URL to clone the public source. Create an empty GitHub repository after privacy review, then run:
 
 ```sh
-git remote add origin https://github.com/Bibar1s/YOUR-REPOSITORY.git
+git remote add origin https://github.com/Bibar1s/bibarys-portfolio-tsis01.git
 git push -u origin main
 # Only after final hosted validation and evidence:
 git tag -a v1.0.0 -m "Validated portfolio release"
@@ -57,12 +57,18 @@ git push origin main --tags
 git rev-parse HEAD
 ```
 
-Replace YOUR-REPOSITORY with the real repository name. Configure your own GitHub no-reply email for future commits. Existing generated commits use an explicitly non-deliverable example.invalid email to avoid inventing private account details. No personal credentials belong in commit messages, URLs, source, transcripts or screenshots.
+The repository URL is real. Do not reset an existing remote blindly. Configure your own GitHub no-reply email for future commits. Existing generated commits use an explicitly non-deliverable example.invalid email to avoid inventing private account details. No personal credentials belong in commit messages, URLs, source, transcripts or screenshots.
 
 ## Licenses
 
 No third-party site template is used. The SVG mark and local styles are original AI-assisted project assets. No photographs, certificates, institutional logos or icon packs are distributed. Tailwind dependency license is MIT; see THIRD_PARTY_NOTICES.md. No open-source license is assigned to the student's personal content or original project code without their choice. Public visibility does not itself grant unrestricted reuse.
 
-## Ready diagrams and reports
+## Publication and ready documents
 
-See docs/diagrams/UML-Diagrams.pdf for all three rendered diagrams, and docs/diagrams/ for PNG/SVG/PlantUML files. reports/ contains the privacy-filtered report and AI-evidence drafts. dist/ is the only hosting upload directory.
+This is the public privacy-filtered checkout. Original raw prompts and the original identifier-bearing Git history remain private; see PUBLICATION.md.
+The repository contains the bold-design website, reports/01_Report.pdf, reports/03_AI_Evidence.pdf, docs/diagrams/UML-Diagrams.pdf and individual PNG/SVG/PlantUML diagrams.
+The 509-word docs/reflection-draft.md is an AI-assisted factual draft requiring student revision and actual launch details; it is not an independently written final reflection.
+
+## Additional accessibility scan
+
+On the QA workstation, install `playwright` and `axe-core` as development-only packages and run `node tests/accessibility.cjs` with the local server running. Six WCAG 2.1 A/AA scans cover kk/ru/en at 375px and 1440px. No selected-rule violations remain after fixing the logo's accessible name. Contrast checks still have incomplete items due to decorative pseudo-elements; human review is required. See the initial failure and corrected result JSON files in evidence/.
