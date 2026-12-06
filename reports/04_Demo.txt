@@ -1,10 +1,12 @@
-Software Engineering TSIS #01 - DEMO RECORD (NOT LAUNCHED)
+Software Engineering TSIS #01 - DEMO RECORD (HOSTED; HUMAN ASSESSMENT EVIDENCE PENDING)
 Author: Zhaksylyk Bibarys
-Public HTTPS URL: PENDING - no InfinityFree account/deployment yet
+Public HTTPS URL: https://24b031770.freedev.app/
 Public repository URL: https://github.com/Bibar1s/bibarys-portfolio-tsis01
-Final submitted release commit: PENDING - local candidate commit is recorded below
-Launch date/time/timezone: PENDING
+Deployed website source commit: 02da411184d69a34292a61e1985e579fabd99adb
+Launch verified: 2026-12-06 19:30:33 Asia/Qyzylorda (UTC+05:00)
 Login: not used; no test credentials required
-Known limitations: human translation/accessibility/usability testing; official school title and formal extracurricular details; hosted HTTPS/performance/link verification; teacher checkpoints; six complete meaningful AI exchange records; 400-600 word personal reflection; public repository and hosting deployment remain pending.
+Known limitations: human translation/accessibility/usability testing; official school title and formal extracurricular details; teacher checkpoints; student evaluation of six preserved AI exchanges; a student-reviewed 400-600 word personal reflection; external-profile availability may vary. Hosted HTTPS, 12 locale/width cases, navigation, persistence and keyboard checks passed. Initial mobile Lighthouse performance: 97/100 before the final privacy-copy/cache-version update; the final update was browser-retested without a new benchmark. InfinityFree uses a first-visit ?i=1 browser-check redirect.
 Upload only 02_Source/dist CONTENTS to the selected domain's htdocs.
 No passwords, private photos, grades, certificates or personal account secrets are included.
+
+Submission snapshot: release tag v1.0.0 (human assessment evidence remains pending).

@@ -2,7 +2,7 @@
 
 Zhaksylyk Bibarys | KBTU | Information Systems | Prepared 6 December 2026
 
-Status: working local implementation and engineering pack; not a claim of completed launch or final submission. The public source repository is available at https://github.com/Bibar1s/bibarys-portfolio-tsis01. InfinityFree hosting, supervision, another-person testing and final reflection remain to be completed. All personal claims are based on information supplied by the student. Review all translations personally before publishing. The website contains Kazakh, Russian and English; report prose and code identifiers are English.
+Status: portfolio published on InfinityFree with recorded hosted browser and performance checks; assessment evidence is still incomplete. The public source repository is available at https://github.com/Bibar1s/bibarys-portfolio-tsis01. Live HTTPS website: https://24b031770.freedev.app/. Supervision, another-person testing, student evaluation of the preserved AI exchanges and the student-reviewed reflection remain to be completed. All personal claims are based on information supplied by the student. Review all translations personally before publishing. The website contains Kazakh, Russian and English; report prose and code identifiers are English.
 
 ## T1. Requirements baseline and Agile plan
 
@@ -38,7 +38,7 @@ Exclusions: authentication, private media, uploads, database, Java server deploy
 | NFR-01 | Responsiveness: no horizontal document overflow at 320, 375, 768 and 1440 CSS pixels in all three languages; verify portrait and landscape manually. | AC-12 |
 | NFR-02 | Usability: consistent navigation and page structure, visible current language, at least 44px-high primary controls; another person locates education, changes language and opens contact without assistance. | AC-13 |
 | NFR-03 | Accessibility: target WCAG 2.1 AA; keyboard operation, visible focus, skip link, landmarks, correct lang, 4.5:1 ordinary-text contrast, 3:1 large-text/UI contrast, 200% resize, 320px reflow and text spacing. Conformance requires manual review, not just automated passes. | AC-14 |
-| NFR-04 | Privacy: no prohibited personal details, private media, analytics, account data or submission documents in public files; store only locale preference. | AC-10 |
+| NFR-04 | Privacy: no prohibited personal details, private media, analytics, account data or submission documents in public files; the portfolio code stores only locale preference; the provider browser-check cookie is disclosed separately. | AC-10 |
 | NFR-05 | Security: serve the release over valid HTTPS without mixed content; no secrets, untrusted HTML insertion, cosmetic login or unvalidated input paths. | AC-15 |
 | NFR-06 | Performance: local public source/assets total below 100KB; hosted mobile Lighthouse performance at least 90 as an engineering target, measured with recorded conditions. Browser CDN overhead is measured separately and may require replacing CDN with generated CSS after teacher approval. | AC-16 |
 | NFR-07 | Maintainability: separate text, styling and behavior, identical locale keys, clear README/AGENTS instructions, editable UML and meaningful Git history; no required build step for hosting. | AC-17 |
@@ -72,12 +72,12 @@ ID convention: FR identifies behavior; NFR identifies quality; US identifies a u
 | BL-06 | Must | Responsive, accessibility and graceful-failure improvements. | 2 | BL-05 | 3 points |
 | BL-07 | Must | At least 12 executed tests, traceability, human testing and review (T6/T7). | 2 | BL-06 | 3 points |
 | BL-08 | Must | InfinityFree free subdomain, HTTPS launch tests, tag and evidence (T8). | 2 | BL-07 | 2 points |
-| BL-09 | Must | Six real AI exchanges and 400-600 word personal reflection. | Both | Preserved raw outputs | 2 points |
+| BL-09 | Must | Six real AI exchanges and student-reviewed 400-600 word personal reflection. | Both | Preserved raw outputs | 2 points |
 | BL-10 | Could | A verified future backend project with a safe public repository link. | Future | Real completed work | Unestimated |
 
 Iteration 1 goal: make facts, scope, design and a readable English baseline reviewable. Exit: CP-01 requirements and CP-02 design reviewed; CP-03 local prototype ready. Iteration 2 goal: complete locales, verify quality, review and launch. Exit: CP-04 quality evidence and CP-05 hosted demonstration. Points are planning estimates, not completed work hours. The generated baseline already integrates the three languages; Git history must not be presented as proof that two teacher-supervised iterations occurred. Execute the remaining review cycle as a real iteration and record changes.
 
-Definition of ready: facts/source and acceptance criterion known; dependencies resolved; privacy classification assigned. Definition of done: acceptance tests pass, human review recorded, translations checked, security/accessibility issues resolved or honestly documented, source committed, hosted release tested and evidence archived. Current implementation is below the final definition of done because launch and human/supervision evidence are pending.
+Definition of ready: facts/source and acceptance criterion known; dependencies resolved; privacy classification assigned. Definition of done: acceptance tests pass, human review recorded, translations checked, security/accessibility issues resolved or honestly documented, source committed, hosted release tested and evidence archived. The site is launched and source artifacts are archived, but the assignment definition of done remains open because human/supervision evidence, student evaluation of preserved AI exchanges and the student-reviewed reflection are pending.
 
 ### 1.6 Risks and supervision change log
 
@@ -98,7 +98,7 @@ Definition of ready: facts/source and acceptance criterion known; dependencies r
 | CP-04 | Executed tests, defects, accessibility and AI review | PENDING - local automated results exist; human/supervision review absent. |
 | CP-05 | HTTPS URL, final commit, evidence and demonstration | PENDING - no hosting account or public URL yet. |
 
-Actual clarification log, 6 December 2026: student initially confirmed no existing InfinityFree account or public repository; selected GitHub/LinkedIn as contact; supplied both URLs. Later the student selected the bold animated design and authorized GitHub publication. A public source repository was created and populated on 6 December 2026; website hosting remains pending. Tracking parameters were removed from LinkedIn. This is user clarification, not teacher approval. No checkpoint approval has been fabricated.
+Actual clarification log, 6 December 2026: student initially confirmed no existing InfinityFree account or public repository; selected GitHub/LinkedIn as contact; supplied both URLs. Later the student selected the bold animated design and authorized GitHub publication. A public source repository was created and populated on 6 December 2026; the site was later published at https://24b031770.freedev.app/ and verified over HTTPS. Tracking parameters were removed from LinkedIn. This is user clarification, not teacher approval. No checkpoint approval has been fabricated.
 
 ## T2. Content, privacy and ethics
 
@@ -131,7 +131,7 @@ The authoritative implementation inventory is docs/content-inventory.csv, contai
 | Hosting passwords, email, keys and account identifiers | None | Private provider account | Student / provider | private - never in repository or htdocs |
 | Student ID | Not in website content; only optional host label | Student supplied it for the assignment subdomain example | Student | omitted from content; subdomain choice requires explicit privacy decision |
 
-Public subdomains are public identifiers. The suggested your-free-subdomain.example encodes a student identifier even if the page omits it. Prefer an available name-based free label such as bibarys-portfolio unless the teacher explicitly requires the ID; confirm this distinction with the teacher. No private material is uploaded even under obscure filenames. A hidden link, JavaScript password or robots.txt is not access control.
+Public subdomains are public identifiers. The student selected the assignment-style public subdomain https://24b031770.freedev.app/. This deliberately exposes the provided identifier in the domain label, while the website body and raw-prompt publication exclusions remain unchanged. No private material is uploaded even under obscure filenames. A hidden link, JavaScript password or robots.txt is not access control.
 
 ### 2.2 Privacy and ethical assessment
 
@@ -141,7 +141,7 @@ Copyright: use original code/mark/text; disclose AI assistance. Tailwind is reus
 
 False claims and bias: retain self-reported statements at their supplied level of specificity. Do not turn interests into experience, preferred technology into mastery, or olympiad achievements into named prizes. Course descriptions are brief subject-area glosses, not verified official syllabi. A fluent student/reviewer must check that translations preserve meaning and do not add status or achievements.
 
-Account security: use unique hosting and repository passwords, MFA if supported, logout on shared machines and avoid publishing control-panel screenshots with identifiers or secrets. There are no visitor accounts and no application database. The provider/CDN can receive IP address and request metadata; the site does not claim to prevent infrastructure logs. Contact uses professional profiles rather than a phone or private mailbox. No form collects visitor data.
+Account security: use unique hosting and repository passwords, MFA if supported, logout on shared machines and avoid publishing control-panel screenshots with identifiers or secrets. There are no visitor accounts and no application database. The provider/CDN can receive IP address and request metadata; the site does not claim to prevent infrastructure logs. Contact uses professional profiles rather than a phone or private mailbox. No form collects visitor data. The observed InfinityFree first-visit check writes a __test cookie and requires JavaScript; its cookie value is not collected in project evidence.
 
 ## T3. Software design and UML
 
@@ -196,7 +196,7 @@ Mobile wireframe
 
 ### 3.2 Architecture and decisions
 
-InfinityFree serves static index.html and assets over HTTPS. Semantic HTML includes the entire English fallback. Local CSS supplies all critical visual styles; Tailwind CDN utility classes are enhancements consistent with the requested stack. locales.js holds complete dictionaries; app.js updates textContent, accessible labels, title, meta description and the document language. motion.js adds short Web Animations API reveals, pointer-follow card lighting, reading progress and active navigation as progressive enhancement. Content stays visible without it; reduced motion disables reveals and transitions and cancels active animations. No API or server-side runtime exists. localStorage stores only portfolio-language; denied storage is caught. IDs and hash are not replaced, so switching preserves section context and focus. Professional links leave the website in the same tab. No forms imply no validation messages are needed; if a form is later added, it needs translated labels, error states and real server validation.
+InfinityFree serves static index.html and assets over HTTPS. Semantic HTML includes the entire English fallback. Local CSS supplies all critical visual styles; Tailwind CDN utility classes are enhancements consistent with the requested stack. locales.js holds complete dictionaries; app.js updates textContent, accessible labels, title, meta description and the document language. motion.js adds short Web Animations API reveals, pointer-follow card lighting, reading progress and active navigation as progressive enhancement. Content stays visible without it; reduced motion disables reveals and transitions and cancels active animations. No API or server-side runtime exists. The portfolio localStorage stores only portfolio-language; denied storage is caught. InfinityFree separately sets a browser-verification cookie on first visits. IDs and hash are not replaced, so switching preserves section context and focus. Professional links leave the website in the same tab. No forms imply no validation messages are needed; if a form is later added, it needs translated labels, error states and real server validation.
 
 | Decision | Choice and reason | Trade-off |
 | --- | --- | --- |
@@ -357,7 +357,7 @@ Inspect generated code before accepting it: compare every public statement to su
 
 app.js allowlists locale keys, restores only a supported preference, changes html.lang, translates every data-i18n element and data-i18n-aria label, updates title/description, sets aria-pressed on the active button and announces a short translated status. It uses textContent to avoid interpreting strings as HTML. The native buttons work with keyboard and touch; their language names have their own lang attributes. The fieldset is hidden until JavaScript and dictionaries load, preventing inert controls in the English-only no-script fallback. The switcher remains available in the shared header; this is a one-page website, so there are no separate pages with missing controls.
 
-Storage and CDN failures are tested. With JavaScript entirely disabled the site intentionally falls back to English; three-language interaction requires JavaScript. This limitation is disclosed rather than presented as full multilingual support without scripting. No private material is protected by JavaScript.
+Storage and CDN failures are tested. With JavaScript disabled, the local static document falls back to English; three-language interaction requires JavaScript. InfinityFree can block a first no-JavaScript visit with its provider browser check before the portfolio is delivered, so the local fallback result is not claimed as hosted no-JavaScript support. This limitation is disclosed rather than presented as full multilingual support without scripting. No private material is protected by JavaScript. See docs/hosting-limitations.md for the provider browser check and local-versus-hosted no-JavaScript distinction.
 
 ### 5.2 WCAG 2.1 AA checklist
 
@@ -410,16 +410,16 @@ Scope: requirements-to-test traceability, semantic content, every locale, naviga
 | TC-19 | AC-13, AC-14 | Reduced-motion preference, 44px button heights. | PASS partial usability/accessibility coverage |
 | TC-20 | AC-12, AC-14 | Apply WCAG text-spacing values on Kazakh mobile layout. | PASS Edge + Chrome |
 | TC-21 | AC-13, AC-14 | Another person completes education/language/contact tasks; screen-reader, zoom, full keyboard and translation review. | NOT RUN - human session required |
-| TC-22 | AC-15, AC-18 | On hosted HTTPS URL inspect certificate, requests, all locales/anchors/assets/profile destinations and mobile layout. | NOT RUN - hosting required |
-| TC-23 | AC-16 | Sum local public file bytes, run hosted mobile Lighthouse with environment recorded. | Local size measured in quality-results.json; Lighthouse NOT RUN |
-| TC-24 | AC-17, AC-18 | Verify repo instructions, archive, final commit and hosted release match. | Local Git/archive prepared; hosted match NOT RUN |
+| TC-22 | AC-15, AC-18 | Check hosted HTTPS page, locales, metadata, anchors, assets, keyboard and responsive layout. | PASS scoped hosted browser checks: 12 locale/width combinations, four navigation links, language persistence, skip link and no mixed-content attributes; external profile reachability and detailed TLS/header review remain limited |
+| TC-23 | AC-16 | Sum local public file bytes, run hosted mobile Lighthouse with environment recorded. | PASS local size budget; exact staged Git assets total 43,923 bytes. Initial hosted mobile Lighthouse performance 97/100 before the final privacy-copy/version correction; see evidence/hosted/performance-summary.json. |
+| TC-24 | AC-17, AC-18 | Verify repo instructions, archive, final commit and hosted release match. | PASS source commit, staged manifest, public URL and screenshots recorded. All six initial asset response lengths/statuses matched in Lighthouse; the final text/version update was checked through the hosted browser. Server-side cryptographic byte comparison was not performed. |
 | TC-25 | AC-06 | Switch language while at #learning and confirm same hash, scroll context and button focus. | PASS local Edge hash/focus check in quality-results.json; manual scroll perception review pending |
 | TC-26 | AC-14 | Reduced motion disables reveals and cancels motion after preference changes. | PASS Edge + Chrome |
 | TC-27 | AC-08, AC-14 | Scroll to page end; progress fills and Contact is the only current nav item. | PASS after bottom-of-page correction; initial failure preserved |
 | TC-28 | AC-11 | Block motion.js; text remains visible and language switching still works. | PASS Edge + Chrome |
 | TC-29 | AC-14 | Run axe-core WCAG 2.1 A/AA automated rules in all three locales at 375px and 1440px. | Six local scans: zero reported violations after correcting the wordmark accessible name; contrast/manual review remains incomplete |
 
-Every AC-01 through AC-18 has a test mapping above. A partial pass does not make the whole criterion pass: AC-09 awaits external-link verification; AC-13/14 await human accessibility/usability work; AC-15 awaits HTTPS; AC-16 awaits hosted performance; AC-18 awaits launch. Preserve failed runs and corrective commits rather than overwriting their history.
+Every AC-01 through AC-18 has a test mapping above. A partial pass does not make the whole criterion pass: AC-09 awaits external-link verification; AC-13/14 await human accessibility/usability work; AC-15 has scoped hosted HTTPS evidence; AC-16 meets the recorded budget and single-run performance target; AC-18 has launch evidence but final submission/human review remains open. Preserve failed runs and corrective commits rather than overwriting their history.
 
 No application forms exist: form-validation tests are not applicable. No visitor authentication exists: login/access-control tests are not applicable. If either feature is added, update scope, threat model, translations and tests before launch.
 
@@ -444,7 +444,7 @@ Assets: public-content integrity, author reputation, repository/hosting accounts
 | Security headers / CSP | No strict CSP deployed because runtime Tailwind injects styles and may need relaxed policies; headers vary by host. | Inspect host headers. Do not claim strict CSP/SRI or HSTS without testing. |
 | Backup / dependability | Local Git, first-version archive and release ZIP. | Push to chosen public repository after privacy audit; retain a private backup. |
 
-Security outcome: scoped controls are implemented; the hosted security gate remains open. Never add a JavaScript-only password screen and call it authentication. Future private content requires a real server-enforced authorization boundary, password hashing, secure session management, CSRF controls and a separate threat model; it is outside this static release.
+Security outcome: scoped controls are implemented; the hosted HTTPS page and authored resource references were verified; a full manual security review is not claimed. Never add a JavaScript-only password screen and call it authentication. Future private content requires a real server-enforced authorization boundary, password hashing, secure session management, CSRF controls and a separate threat model; it is outside this static release.
 
 ### 6.4 Quality improvements observed in this workflow
 
@@ -460,23 +460,24 @@ Additional automated accessibility review used axe-core across all locales and d
 
 ### 7.2 AI workflow and six-exchange evidence
 
-Tool: Codex desktop, 6 December 2026. Specific product model label: not reliably visible; do not guess. Context provided: assignment facts, requirements/constraints, local source structure, supplied contact links, generated locale files, browser test failures/results and review goals. Workflow: analyze -> design -> generate -> inspect -> test -> correct -> review -> package. Tests are evidence about behavior, not proof that every generated claim is true.
+Tool: Codex desktop, 6 December 2026. Configured model at visible-history export: gpt-6.1-sol. Per-turn historical model versions are not supplied and are not guessed. Context provided: assignment facts, requirements/constraints, local source structure, supplied contact links, generated locale files, browser test failures/results and review goals. Workflow: analyze -> design -> generate -> inspect -> test -> correct -> review -> package. Tests are evidence about behavior, not proof that every generated claim is true.
 
-The assignment requires at least six meaningful AI exchanges with exact prompts and complete responses across planning, implementation, testing, debugging, refactoring and review. A readable transcription of the initial human request is preserved; export the actual chat to retain exact formatting and complete responses. This session is not presented as six separate completed exchanges. 03_AI_Evidence.pdf and docs/ai-workflow.md contain an honest evidence ledger and six follow-up prompt templates. Export this actual chat for its complete responses; then conduct and save any missing exchanges. A suggested prompt is not an executed exchange. Do not submit the evidence template as if all six records exist.
+Six completed project exchanges have now been exported from the actual visible chat history, including user requests, clarifications, complete final answers and visible progress messages. E-01 covers planning/implementation/baseline tests; E-02 covers refactoring/debugging/testing; E-03 covers report traceability; E-04 covers design; E-05 covers accessibility/privacy review and publication; E-06 covers deployment debugging. 03_AI_Evidence.pdf contains the preserved messages and AI-assisted evaluations. Original-language quotations are retained; public redactions are explicit. No synthetic exchanges, hidden reasoning or full tool transcript are claimed. The student must verify the evaluations personally.
 
 For each real exchange retain: timestamp, tool/model if visible, exact prompt, complete unedited response or attached code, accepted/rejected changes, your own evaluation, affected FR/NFR/AC IDs, test evidence and commit. Preserve raw transcript privately if it contains account data; submit a redacted copy with an explicit redaction note and no credentials. The report must not claim independent student or teacher verification until it occurs.
 
 ### 7.3 Agentic review example and review checklist
 
-This is an AI self-review example with locally verified outcomes, not an independently spawned agent audit. The review prompt and disposition ledger are in docs/review.md. To satisfy the teacher's exact evidence requirement, run a separate review exchange, save its complete response, and personally verify every important finding. The records below show the required categories without inventing a separate reviewer conversation.
+This is an in-process AI self-review with verified code/test evidence, not an independently spawned reviewer conversation. The review brief is derived from the user's T7 request. The disposition ledger records retained safeguards, an actual corrected AI-generated test assumption and a rejected animation option. Six visible exchanges are preserved separately. The student must personally verify important findings.
 
 | Review item | Suggestion | Disposition and reasoning | Evidence |
 | --- | --- | --- | --- |
 | RV-01 | Preserve essential layout when the Tailwind CDN is unavailable. | Accepted: authored local CSS covers all critical layout; remote utilities are optional. | TC-15 passes in Edge/Chrome. |
 | RV-02 | Avoid visible language controls that cannot work without JS/dictionaries. | Accepted: hidden fieldset is revealed only after dictionaries load. | TC-16 confirms no inert switcher in fallback. |
 | RV-03 | Prevent storage restrictions from crashing initialization. | Accepted: wrap storage reads/writes, allowlist locale values and default to en. | TC-12/13/14 pass. |
-| RV-04 | Remove all localStorage because any preference violates privacy. | Corrected: one non-sensitive locale value is disclosed; optional storage failure is tolerated. No claim of jurisdiction-specific legal compliance is made. | app.js writes only portfolio-language; privacy note explains it. |
-| RV-05 | Add a client-side login to protect private photos. | Rejected: a static password screen cannot enforce access control; private photos/auth are excluded. | No private media or login exists; scope/threat model document exclusion. |
+| RV-04 | Expect all running animations to stop immediately when a test changes the reduced-motion preference. | Corrected: media-query change events are asynchronous; the test now waits up to one second for cancellation before asserting. | TC-26 and design-refresh-chrome-motion-timing.json preserve failure and correction. |
+| RV-05 | Add a custom cursor and inertial scrolling as optional animation enhancements. | Rejected during the in-process review: retain native cursor/scrolling for predictable keyboard and touch behavior; optional card lighting supplies feedback. This is a reviewed design alternative, not a quoted external reviewer finding. | E-02 design brief, motion.js and TC-10/19. |
+| RV-06 | Include the visible ZB. wordmark text in its accessible name. | Accepted and fixed after axe-core found label-content-name-mismatch. | accessibility-initial-failure.json and six corrected scans in accessibility-results.json. |
 
 Review checklist: verify all FR/NFR/AC coverage; inspect every public factual statement; check complete and consistent kk/ru/en keys; inspect accessible names, contrast, keyboard and zoom; search source/history for secrets; inspect dependency URLs/license/version; verify textContent and allowlists; reproduce failure handling; check upload boundary; record real tests/defects; preserve prompts and complete responses; confirm release hash and evidence match the hosted files.
 
@@ -485,7 +486,7 @@ Review checklist: verify all FR/NFR/AC coverage; inspect every public factual st
 ### 8.1 InfinityFree deployment: File Manager -> htdocs
 
 1. Create a free InfinityFree account at https://www.infinityfree.com/ using your own account details. Choose free hosting only; do not buy hosting, a domain or a subscription. Complete required email verification yourself. Never share account passwords in this report/chat/repository.
-2. In the client area, create a free hosting account and select an available free subdomain extension from the current list. Availability changes. A name-based free label avoids publishing the student identifier. If the teacher specifically requires the ID label, decide that consciously and record the exception. The example your-free-subdomain.example is not registered by this work and is not a launch URL.
+2. In the client area, create a free hosting account and select an available free subdomain extension from the current list. Availability changes. A name-based free label avoids publishing the student identifier. If the teacher specifically requires the ID label, decide that consciously and record the exception. The student selected 24b031770.freedev.app during account setup; it is now the actual live website address.
 3. Open the hosting account's File Manager. Identify the document root for your selected domain. The first domain commonly uses /htdocs; an additional domain may have its own domain/htdocs directory. Follow the root shown in the dashboard rather than guessing. Do not upload outside the correct htdocs.
 4. Back up any existing files before replacing them. In the correct htdocs, remove only the provider welcome/index file that conflicts with your own index, if present. Do not remove unrelated account/domain files.
 5. Upload index.html directly into htdocs and create/upload assets/ containing app.js, motion.js, locales.js, styles.css and mark.svg. Use individual files if the file manager does not support archive extraction. Do not upload the ZIP itself as the website. Avoid htdocs/dist/index.html nesting.
@@ -495,7 +496,7 @@ Review checklist: verify all FR/NFR/AC coverage; inspect every public factual st
 9. Run TC-22 on the hosted URL: all locales and Cyrillic/Kazakh glyphs, title/description, every anchor, CSS/JS/favicon, professional profile destinations, 320/375px layouts, keyboard, privacy note and blocked-CDN behavior. Confirm no unexpected errors/mixed content in DevTools. Local test passes do not count as this step.
 10. Capture dated desktop and mobile screenshots in every language and record URL, browser and device. Crop/redact hosting dashboard identifiers and never include passwords. Run hosted performance/accessibility checks and record actual results and limitations.
 11. Create a public GitHub repository through your own account after reviewing the source/evidence for private data. Push the existing local history. Use a GitHub no-reply commit email if preferred. Put the real repository URL in README and 04_Demo.txt.
-12. After hosted checks and human review pass, commit final evidence and tag v1.0.0. Record the exact final commit from git rev-parse HEAD and the launch date with timezone. Archive the release. Finish a personal 400-600 word reflection and regenerate report/evidence PDFs. No real release tag is created by this draft pack because launch has not occurred.
+12. After hosted checks and human review pass, commit final evidence and tag v1.0.0. Record the exact final commit from git rev-parse HEAD and the launch date with timezone. Archive the release. Finish a personal 400-600 word reflection and regenerate report/evidence PDFs. A source archive records the deployed commit and its evidence. Final submission readiness still requires the uncompleted human/supervision/AI-evidence checks.
 
 ```text
 Expected hosting contents:
@@ -513,17 +514,17 @@ htdocs/
 
 | Field | Current value / required evidence |
 | --- | --- |
-| Hosting / subdomain | PENDING - free InfinityFree account not yet created |
-| Public HTTPS URL | PENDING - no deployment performed |
-| Public repository URL | https://github.com/Bibar1s/bibarys-portfolio-tsis01 - source publication verified; InfinityFree launch remains pending |
-| Local source commit | See 04_Demo.txt and git log; not a launched release |
-| Launch date and timezone | PENDING - enter actual Asia/Qyzylorda time and UTC if useful |
-| Hosted all-language desktop/mobile screenshots | PENDING - current screenshots are LOCAL ONLY |
-| Hosted test/security/performance results | PENDING - run TC-22/23 |
+| Hosting / subdomain | Free InfinityFree hosting active; student-selected 24b031770.freedev.app |
+| Public HTTPS URL | https://24b031770.freedev.app/ - verified in a browser over HTTPS |
+| Public repository URL | https://github.com/Bibar1s/bibarys-portfolio-tsis01 - source publication and InfinityFree website launch verified |
+| Deployed source commit | 02da411184d69a34292a61e1985e579fabd99adb; see deployment-manifest.json for the six staged asset hashes |
+| Launch verified at | 6 December 2026, 19:30:33 Asia/Qyzylorda (14:30:33 UTC); this is verification time, not a provider-server timestamp |
+| Hosted all-language desktop/mobile screenshots | evidence/hosted/desktop-en.jpg, desktop-kk.jpg, desktop-ru.jpg and mobile-en.jpg, mobile-kk.jpg, mobile-ru.jpg |
+| Hosted test/security/performance results | Scoped TC-22/23 evidence recorded; initial mobile Lighthouse performance 97/100, LCP 2.0s, TBT 50ms, CLS 0; the later text/version update was browser-retested, not rebenchmarked. Provider first-visit redirect to ?i=1 documented. |
 | Another-person test and translation review | PENDING - run TC-21 |
 | Teacher checkpoint changes | PENDING - complete CP-01 to CP-05 honestly |
-| Six complete meaningful AI exchanges | PENDING - preserve/export actual exchanges |
-| Release tag / archive | Candidate archive prepared; v1.0.0 only after final validation |
+| Six complete meaningful AI exchanges | Six completed project exchanges exported with full visible messages; public redactions documented. Student evaluations remain to be checked. |
+| Release tag / archive | Published website/source snapshot is archived and tagged v1.0.0; human assessment evidence remains explicitly pending |
 | Personal 400-600 word reflection | PENDING - template below |
 
 ### 8.3 Reflection template (write 400-600 words yourself)
@@ -541,6 +542,25 @@ Paragraph 4, 70-90 words: Summarize what you actually tested, naming the devices
 Paragraph 5, 70-90 words: Describe how AI affected the process across your preserved exchanges. Identify an accepted suggestion, a suggestion you corrected and a suggestion you rejected, explaining the evidence behind each decision. Explain which code you can now describe independently, where AI output needed correction, and what responsibility remained yours.
 
 Paragraph 6, 70-90 words: Describe the actual InfinityFree launch, HTTPS URL, final commit and hosted checks. Explain any provider or performance limitation you encountered without inventing a success. State what remains incomplete, the next improvement you would prioritize and how the project supports your Java backend goal. Finish with a concrete learning outcome based on work you personally performed.
+
+### 8.3b Factual reflection draft (AI-assisted; student revision required)
+
+This draft describes observed project work. It is not a claim of independently written student reflection. Review the facts, add personal evaluation and actual human/supervision evidence before final submission.
+
+The goal of this project was to create an original personal portfolio that could be published on free InfinityFree hosting. The initial brief combined personal content with a traceable engineering process. It required Kazakh, Russian and English, responsive layouts, privacy decisions and evidence of AI assistance. The supplied facts established the content boundaries: Information Systems at KBTU, completed programming and web subjects, personal interests and a future direction in Java backend development. The portfolio itself became the implemented software artifact rather than an invented project history.
+
+Requirements analysis helped distinguish useful public information from details that did not belong on the website. The preferred Spring-related technology stack was presented as a direction, without implying professional mastery. General olympiad achievements remained general because specific competitions and results were not supplied. No private photos, grades, telephone number or documents were added. For publication, a separate Git checkout excluded the raw initial prompt and removed student-identifier examples from the public report. The original working package stayed available locally for private evidence.
+
+The architecture remained deliberately small: semantic HTML, local responsive CSS and vanilla JavaScript. Tailwind browser CDN matched the requested classroom stack, while local styles kept essential layout available if the CDN failed. The language controller used separate dictionaries, updated the document language and metadata, and tolerated denied browser storage. An English fallback remained readable without JavaScript. The later bold design changed the palette, typography and visual hierarchy and added short optional reveals and navigation feedback. Reduced-motion preferences and visible content during script failure constrained those effects.
+
+Testing provided concrete reasons to revise the generated code. Twenty-three functional and interaction cases passed in installed Edge and Chrome. A new navigation test exposed a defect at the end of the document: the short Contact section could not reach the normal active-section threshold. The controller was corrected to identify the last section at page end. Another test needed to wait for asynchronous media-query events before checking animation cancellation. Both failed runs were retained, which makes the debugging record more useful than a list containing only successful results.
+
+Additional axe-core scans covered all three languages at mobile and desktop widths. They found that the wordmark accessible name did not contain its visible ZB label. That mismatch was corrected, and the repeated scans reported no violations in the selected rule set. Color contrast still required review because decorative pseudo-elements prevented some automatic determinations. These results demonstrate why automated accessibility tools support, rather than replace, keyboard, screen-reader and human usability testing. Translation review also remains a human responsibility.
+
+The source, diagrams, draft reports and safe test evidence were published to GitHub. The site was then uploaded through InfinityFree File Manager and opened successfully over HTTPS. Hosted checks covered three languages at four widths, navigation, stored language and keyboard access. A mobile Lighthouse run scored 97 for performance, with the provider redirect recorded as a limitation. Teacher checkpoint feedback, another-person testing and student evaluation of the six preserved AI exchanges still remain open. The final reflection needs the student’s own evaluation of these results. A compiled local stylesheet and a verified Java backend project are appropriate next improvements.
+
+Draft word count: 519
+
 
 ### 8.4 Submission checklist and verified references
 

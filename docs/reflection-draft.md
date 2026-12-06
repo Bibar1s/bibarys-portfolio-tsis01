@@ -1,6 +1,6 @@
 # AI-assisted reflection draft - student review required
 
-This is a factual draft based on the recorded project work, not a claim that the student personally performed every tool action or that launch has happened. Rewrite it in your own voice and add real hosted-site and supervision evidence before final submission.
+This is a factual draft based on the recorded project work, not a claim that the student personally performed every tool action or that launch has happened. Rewrite it in your own voice and add real supervision and human-testing evidence before final submission.
 
 ## Draft
 
@@ -14,6 +14,6 @@ Testing provided concrete reasons to revise the generated code. Twenty-three fun
 
 Additional axe-core scans covered all three languages at mobile and desktop widths. They found that the wordmark accessible name did not contain its visible ZB label. That mismatch was corrected, and the repeated scans reported no violations in the selected rule set. Color contrast still required review because decorative pseudo-elements prevented some automatic determinations. These results demonstrate why automated accessibility tools support, rather than replace, keyboard, screen-reader and human usability testing. Translation review also remains a human responsibility.
 
-The source, diagrams, draft reports and safe test evidence were published to a public GitHub repository. This is source publication, not completion of the required InfinityFree launch. At the time of this draft, public HTTPS hosting checks, teacher checkpoint feedback, another-person testing and complete AI exchange records remained open. The final reflection must add what actually happened during launch and what the student personally learned. The next technical improvement would be a compiled local Tailwind stylesheet, followed by a verified backend project that supports the stated Java career direction.
+The source, diagrams, draft reports and safe test evidence were published to GitHub. The site was then uploaded through InfinityFree File Manager and opened successfully over HTTPS. Hosted checks covered three languages at four widths, navigation, stored language and keyboard access. A mobile Lighthouse run scored 97 for performance, with the provider redirect recorded as a limitation. Teacher checkpoint feedback, another-person testing and student evaluation of the six preserved AI exchanges still remain open. The final reflection needs the student’s own evaluation of these results. A compiled local stylesheet and a verified Java backend project are appropriate next improvements.
 
-Draft word count: 509
+Draft word count: 519

@@ -1,0 +1,42 @@
+{
+  "website": "https://24b031770.freedev.app/",
+  "hosting": "InfinityFree free hosting and free subdomain",
+  "source_commit": "02da411184d69a34292a61e1985e579fabd99adb",
+  "status": "Published; final privacy-copy/version update verified in 12 hosted locale/width cases.",
+  "created_at_utc": "2026-12-06T14:51:31.598726+00:00",
+  "public_data_note": "The student selected the assignment-style subdomain. No student identifier is printed in the website body. No hosting username, password or control-panel URL is included in this manifest.",
+  "upload_boundary": "Only these six files belong in the selected domain htdocs. Reports, .git and private evidence are excluded.",
+  "files": [
+    {
+      "path": "assets/app.js",
+      "bytes": 1638,
+      "sha256": "d9828e2714a5380ae15f2ca0b674cdb98ca45a615515cec3f1e9ce9b295f08b7"
+    },
+    {
+      "path": "assets/locales.js",
+      "bytes": 16426,
+      "sha256": "e2e43e65c996dfaf418cba04acca26050f0f9583c744a1ddb020b35e353c3ec2"
+    },
+    {
+      "path": "assets/mark.svg",
+      "bytes": 195,
+      "sha256": "6722d7fda48b11b1ad812b08753c4965a3cb9bd52d5443d9f34d663f47759451"
+    },
+    {
+      "path": "assets/motion.js",
+      "bytes": 3607,
+      "sha256": "fbc87774e2f35a8457b876042ef791554a64d9bc36dd4b596a877f283bca274a"
+    },
+    {
+      "path": "assets/styles.css",
+      "bytes": 10946,
+      "sha256": "72fb50fce933e7137e1edc46ba0967f8bf7f209b05afd6831beb8f6348cf8f87"
+    },
+    {
+      "path": "index.html",
+      "bytes": 11111,
+      "sha256": "d020cf47270991677984576fbd46e4f4673c62a0534083659a90d6d7bc3fd996"
+    }
+  ],
+  "latest_hosted_verification_utc": "2026-12-06T14:57:16.750Z"
+}

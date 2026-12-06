@@ -1,0 +1,234 @@
+{
+  "baseURL": "https://24b031770.freedev.app/",
+  "checkedAtUTC": "2026-12-06T14:30:33.670Z",
+  "sourceCommit": "c0ca6a6a74f95d1a55967455612de8b399598fdb",
+  "uploadMethod": "InfinityFree File Manager: Upload & Unzip into /htdocs",
+  "uploadedPaths": [
+    "assets/app.js",
+    "assets/locales.js",
+    "assets/mark.svg",
+    "assets/motion.js",
+    "assets/styles.css",
+    "index.html"
+  ],
+  "responsiveLanguageChecks": [
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "en",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Information Systems at KBTU",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 320
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "kk",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | ҚБТУ-дағы ақпараттық жүйелер",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 320
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "ru",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Информационные системы в КБТУ",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 320
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "en",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Information Systems at KBTU",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 375
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "kk",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | ҚБТУ-дағы ақпараттық жүйелер",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 375
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "ru",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Информационные системы в КБТУ",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 375
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "en",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Information Systems at KBTU",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 768
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "kk",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | ҚБТУ-дағы ақпараттық жүйелер",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 768
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "ru",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Информационные системы в КБТУ",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 768
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "en",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Information Systems at KBTU",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 1440
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "kk",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | ҚБТУ-дағы ақпараттық жүйелер",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 1440
+    },
+    {
+      "allTranslated": true,
+      "anchorsResolve": true,
+      "https": true,
+      "labelsTranslated": true,
+      "language": "ru",
+      "localLayoutLoaded": true,
+      "metadataMatches": true,
+      "noHorizontalOverflow": true,
+      "oneSelectedLanguage": true,
+      "title": "Zhaksylyk Bibarys | Информационные системы в КБТУ",
+      "url": "https://24b031770.freedev.app/?i=1",
+      "width": 1440
+    }
+  ],
+  "navigation": [
+    {
+      "hash": "#about",
+      "passed": true,
+      "section": "about"
+    },
+    {
+      "hash": "#learning",
+      "passed": true,
+      "section": "learning"
+    },
+    {
+      "hash": "#direction",
+      "passed": true,
+      "section": "direction"
+    },
+    {
+      "hash": "#contact",
+      "passed": true,
+      "section": "contact"
+    }
+  ],
+  "backToTop": true,
+  "languagePersistence": true,
+  "keyboard": {
+    "skipLinkFocused": true,
+    "visibleOutline": true,
+    "enterFocusesMain": true
+  },
+  "privacyAndLinks": {
+    "externalLinks": [
+      {
+        "text": "View portfolio source",
+        "url": "https://github.com/Bibar1s/bibarys-portfolio-tsis01"
+      },
+      {
+        "text": "GitHub profile",
+        "url": "https://github.com/Bibar1s"
+      },
+      {
+        "text": "LinkedIn profile",
+        "url": "https://www.linkedin.com/in/bibarys-zhaksylyk-75a94a420/"
+      }
+    ],
+    "noFormsOrAccounts": true,
+    "noMixedContentAttributes": true,
+    "privacyStatement": "This website has no forms, analytics, or accounts. It stores only your selected language in this browser. The hosting provider and Tailwind CDN receive normal web requests. Professional links lead to external services with their own privacy policies."
+  },
+  "browserWarningsAndErrors": [],
+  "scope": "Hosted browser checks in the in-app browser. Not a human usability test, screen-reader audit or WCAG conformance certificate. External profile destinations are recorded, not independently certified available. Manifest hashes identify the uploaded source archive, not a server-side byte-for-byte download verification."
+}

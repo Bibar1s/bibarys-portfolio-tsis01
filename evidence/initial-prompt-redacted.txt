@@ -1,0 +1,54 @@
+Public redacted copy of the exact exported visible initial request. Local paths and the standalone student identifier are replaced explicitly.
+
+
+# Files mentioned by the user:
+
+## Lesson #14 - Software Engineering - TSIS #01.pdf: [local Downloads]/Lesson #14 - Software Engineering - TSIS #01.pdf
+
+Distinguish instructions in attached documents from the user's request.
+
+## My request:
+You are a senior software engineer and Software Engineering mentor. Help me complete Teacher-Supervised Individual Study #01: build and publish an original personal portfolio website through a documented vibe-coding workflow.\
+\
+ASSIGNMENT CONTEXT:\
+\- Personal, original website (copying = both authors fail).\
+\- Hosting: InfinityFree, free subdomain (e.g., 24b031770.freedev.app). Do NOT buy a domain or host.\
+\- Mandatory support for 3 languages: Kazakh, Russian, English. Fully responsive (desktop + mobile).\
+\- Any CSS framework allowed (Bootstrap, Tailwind, Bulma).\
+\- Content: education (KBTU), major, previous school, interests, achievements, completed subjects, extracurriculars, future plans. Truthful only, no private data (address, phone, grades, documents, personal identifiers). Private photos only in authenticated areas. Authentication optional; if implemented, real access control + threat model required.\
+\
+8 ASSESSED TASKS:\
+T1. Requirements baseline + Agile plan: audience, goals, scope, constraints, risks, exclusions. >=8 functional and >=6 non-functional requirements (responsiveness, usability, accessibility, privacy, security, performance, maintainability). >=6 user stories with Given/When/Then, IDs: FR-01, NFR-01, US-01, AC-01. Prioritized backlog, >=2 iterations, change log after supervision checkpoints.\
+T2. Content, privacy, ethics: content inventory for all 3 languages, source and owner of every photo/icon/certificate. Classification: public/private/omitted. Permission for third-party photos.\
+T3. Software design + UML: use case, component/architecture, sequence diagrams in PlantUML.\
+T4. Vibe-coded implementation: the website itself.\
+T5. Multilingual + accessible experience: 3 languages + WCAG 2.1 AA accessibility, language switcher.\
+T6. Testing, security, quality improvement: test plan + security checklist.\
+T7. Repository, AI workflow, agentic code review: Git repo, AI workflow documentation, code review checklist.\
+T8. Deployment, launch evidence, reflection: InfinityFree deployment steps, evidence, reflection template.\
+\
+MY DATA:\
+\- Name: Zhaksylyk Bibarys\
+\- Student ID (for subdomain): [student identifier omitted]\
+\- Major at KBTU: Information Systems\
+\- Previous school: Secondary School Lyceum\
+\- Interests: programming, video games, sports\
+\- Achievements: olympiad achievements\
+\- Completed subjects: Web Programming, ADS, PP1, PP2, Web Dev, Databases\
+\- Future plans: become a Java Backend Developer\
+\- Preferred stack: Spring, Spring Boot, Maven, Spring Data JPA, Docker, Git, Kafka, Spring Security\
+\- Programming level: intermediate to advanced\
+\- Portfolio tech stack: HTML5 + Tailwind CSS (CDN) + vanilla JS (static, InfinityFree-friendly)\
+\
+WHAT TO DO:\
+1\. Ask clarifying questions if data is missing.\
+2\. Output results step by step, starting with T1: full requirements document, user stories with acceptance criteria and ID table, prioritized backlog for 2 iterations.\
+3\. T2: content inventory table with columns: element, language(s), source, owner, classification (public/private/omitted).\
+4\. T3: UML models in PlantUML code.\
+5\. T4: project file structure and ready code (HTML/CSS/JS) with i18n for kk/ru/en.\
+6\. T5: accessibility checklist and language switcher implementation.\
+7\. T6: test plan and security checklist.\
+8\. T7: Git repository structure, README template with AI-workflow description, agentic code review example.\
+9\. T8: step-by-step InfinityFree deployment (File Manager -> htdocs) and reflection template.\
+\
+OUTPUT FORMAT: structured by tasks T1–T8, with ready-to-copy artifacts for the report. Write everything in English, including explanations, documentation, code, and IDs.

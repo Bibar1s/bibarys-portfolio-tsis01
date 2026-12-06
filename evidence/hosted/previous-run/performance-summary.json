@@ -1,0 +1,73 @@
+{
+  "url": "https://24b031770.freedev.app/",
+  "finalURL": "https://24b031770.freedev.app/?i=1",
+  "fetchTime": "2026-12-06T14:32:47.359Z",
+  "lighthouseVersion": "13.7.0",
+  "performanceScore": 97,
+  "formFactor": "mobile",
+  "throttlingMethod": "simulate",
+  "metrics": {
+    "first-contentful-paint": {
+      "display": "2.0\u00a0s",
+      "numericValue": 2043
+    },
+    "largest-contentful-paint": {
+      "display": "2.0\u00a0s",
+      "numericValue": 2043
+    },
+    "total-blocking-time": {
+      "display": "50\u00a0ms",
+      "numericValue": 47
+    },
+    "cumulative-layout-shift": {
+      "display": "0",
+      "numericValue": 0
+    },
+    "speed-index": {
+      "display": "2.0\u00a0s",
+      "numericValue": 2043
+    }
+  },
+  "warnings": [
+    "The page may not be loading as expected because your test URL (https://24b031770.freedev.app/) was redirected to https://24b031770.freedev.app/?i=1. Try testing the second URL directly."
+  ],
+  "assetResponseChecks": [
+    {
+      "path": "assets/app.js",
+      "expectedBytes": 1638,
+      "responseBytesMatch": true,
+      "status200": true
+    },
+    {
+      "path": "assets/locales.js",
+      "expectedBytes": 16200,
+      "responseBytesMatch": true,
+      "status200": true
+    },
+    {
+      "path": "assets/mark.svg",
+      "expectedBytes": 195,
+      "responseBytesMatch": true,
+      "status200": true
+    },
+    {
+      "path": "assets/motion.js",
+      "expectedBytes": 3607,
+      "responseBytesMatch": true,
+      "status200": true
+    },
+    {
+      "path": "assets/styles.css",
+      "expectedBytes": 10946,
+      "responseBytesMatch": true,
+      "status200": true
+    },
+    {
+      "path": "index.html",
+      "expectedBytes": 11060,
+      "responseBytesMatch": true,
+      "status200": true
+    }
+  ],
+  "scope": "A single mobile Lighthouse performance run. Not a WCAG audit or real-user performance guarantee. InfinityFree first-visit JavaScript checking redirects to ?i=1."
+}

@@ -24,7 +24,7 @@ npm install --no-save playwright
 node tests/verify.cjs
 ```
 
-Start the preview server in another terminal first. If Edge is not installed, install/use an appropriate Playwright browser and adapt the launch option. Do not upload node_modules. Tests write browser-versioned results and two screenshots under evidence/. Existing JSON records document 23 local passes in each of Edge and Chrome. These are Chromium-family browsers; this is not Firefox/Safari, physical-device, human or hosted-site evidence.
+Start the preview server in another terminal first. If Edge is not installed, install/use an appropriate Playwright browser and adapt the launch option. Do not upload node_modules. Tests write browser-versioned results and two screenshots under evidence/. Existing JSON records document 23 local passes in each of Edge and Chrome. These are Chromium-family browsers; this is not Firefox/Safari or physical-device/human evidence. Hosted browser checks are recorded separately.
 
 ## Repository map and implementation
 
@@ -32,7 +32,7 @@ dist/index.html supplies semantic full English fallback. assets/locales.js conta
 
 ## AI workflow and ownership
 
-Built with Codex assistance on 6 December 2026. Product model version was not reliably visible and is not guessed. Requirements, facts, privacy boundaries and the file map were supplied as context. Generated content and code were inspected, tested in installed Edge/Chrome and revised for graceful failure, privacy and maintainability. AI assistance is disclosed; the student must understand every submitted line and personally verify facts, translations and important review findings. See docs/ai-workflow.md and docs/review.md. Suggested prompts do not count as completed exchanges; the six-exchange requirement remains open until raw records are preserved.
+Built with Codex assistance on 6 December 2026. Product model version was not reliably visible and is not guessed. Requirements, facts, privacy boundaries and the file map were supplied as context. Generated content and code were inspected, tested in installed Edge/Chrome and revised for graceful failure, privacy and maintainability. AI assistance is disclosed; the student must understand every submitted line and personally verify facts, translations and important review findings. See docs/ai-workflow.md and docs/review.md. Six completed project exchanges are preserved in the AI Evidence document, with public redactions documented. Student evaluations and important findings still require personal verification.
 
 ## Deploy
 
@@ -40,7 +40,7 @@ Create free InfinityFree hosting and an available free subdomain. Upload only th
 
 ## Evidence and current limitations
 
-The source and safe engineering artifacts are published at https://github.com/Bibar1s/bibarys-portfolio-tsis01. InfinityFree hosting and website deployment remain pending. Contact links use the supplied GitHub/LinkedIn profiles; manual destination review is still needed. Specific olympiad results, formal extracurricular participation, study year and the official school name remain unconfirmed. The portfolio lists outside-course interests and makes no club-membership claim. All translations need fluent human review. WCAG 2.1 AA is a target, not certified conformance. Human testing, supervision checkpoints, hosted HTTPS/performance checks and a final 400-600 word personal reflection remain pending.
+Live portfolio: https://24b031770.freedev.app/. Source and safe engineering artifacts: https://github.com/Bibar1s/bibarys-portfolio-tsis01. Hosted browser evidence and a mobile Lighthouse performance score of 97 are recorded under evidence/hosted/. Contact links use the supplied GitHub/LinkedIn profiles; manual destination review is still needed. Specific olympiad results, formal extracurricular participation, study year and the official school name remain unconfirmed. The portfolio lists outside-course interests and makes no club-membership claim. All translations need fluent human review. WCAG 2.1 AA is a target, not certified conformance. Human testing, supervision checkpoints, student verification of the preserved AI exchanges and a student-reviewed 400-600 word personal reflection remain pending. Hosted HTTPS, responsive-language and performance checks have been executed.
 
 Tailwind browser CDN 4.1.18 is the requested classroom stack. Tailwind documents this runtime CDN as development-only; it adds third-party JavaScript and compilation overhead. Local CSS is the robust fallback. Consider compiled local Tailwind CSS for a later production release after agreeing the stack change.
 
@@ -67,7 +67,7 @@ No third-party site template is used. The SVG mark and local styles are original
 
 This is the public privacy-filtered checkout. Original raw prompts and the original identifier-bearing Git history remain private; see PUBLICATION.md.
 The repository contains the bold-design website, reports/01_Report.pdf, reports/03_AI_Evidence.pdf, docs/diagrams/UML-Diagrams.pdf and individual PNG/SVG/PlantUML diagrams.
-The 509-word docs/reflection-draft.md is an AI-assisted factual draft requiring student revision and actual launch details; it is not an independently written final reflection.
+The 400-600 word docs/reflection-draft.md is an AI-assisted factual draft requiring student revision and actual human/supervision evidence; it is not an independently written final reflection.
 
 ## Additional accessibility scan
 
