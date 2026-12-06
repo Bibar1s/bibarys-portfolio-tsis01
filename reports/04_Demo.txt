@@ -1,0 +1,11 @@
+Software Engineering TSIS #01 - DEMO RECORD (NOT LAUNCHED)
+Author: Zhaksylyk Bibarys
+Public HTTPS URL: PENDING - no InfinityFree account/deployment yet
+Public repository URL: PENDING - local repository only
+Final submitted release commit: PENDING - local candidate commit is recorded below
+Launch date/time/timezone: PENDING
+Login: not used; no test credentials required
+Known limitations: human translation/accessibility/usability testing; official school title and formal extracurricular details; hosted HTTPS/performance/link verification; teacher checkpoints; six complete meaningful AI exchange records; 400-600 word personal reflection; public repository and hosting deployment remain pending.
+Upload only 02_Source/dist CONTENTS to the selected domain's htdocs.
+No passwords, private photos, grades, certificates or personal account secrets are included.
+Local candidate commit (not a launched release): e153b99b49a6d788d3b919093ec06d5d539de516

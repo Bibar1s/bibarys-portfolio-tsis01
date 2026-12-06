@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+actor Visitor
+actor "Portfolio owner" as Owner
+rectangle "Public static portfolio" {
+  usecase "Read profile and education\nFR-01, FR-02" as Read
+  usecase "Read learning and direction\nFR-03, FR-04, FR-05" as Learn
+  usecase "Choose kk / ru / en\nFR-06" as Language
+  usecase "Navigate page sections\nFR-07" as Navigate
+  usecase "Open professional profiles\nFR-08" as Contact
+  usecase "Read privacy statement\nFR-09" as Privacy
+}
+Visitor --> Read
+Visitor --> Learn
+Visitor --> Language
+Visitor --> Navigate
+Visitor --> Contact
+Visitor --> Privacy
+Owner --> Read : verifies truthfulness
+note right of Owner
+  Owner updates local source and deploys files.
+  No public admin or login interface.
+end note
+@enduml

@@ -1,0 +1,31 @@
+@startuml
+actor Visitor
+participant "Browser / HTML" as Browser
+participant "app.js" as App
+participant "locales.js" as Locales
+database "localStorage" as Storage
+Browser -> App : deferred scripts loaded
+App -> Storage : getItem(portfolio-language)
+alt missing, unsupported or unavailable storage
+  App -> App : choose en
+else supported preference
+  App -> App : choose saved kk / ru / en
+end
+Visitor -> Browser : activate language button
+Browser -> App : click(language)
+App -> App : validate allowlist
+App -> Locales : read dictionary
+Locales --> App : translated strings
+App -> Browser : update textContent, title, description,
+App -> Browser : html.lang, labels, aria-pressed
+App -> Storage : try setItem(language)
+alt storage denied or full
+  Storage --> App : exception
+  App -> App : retain in-memory selection
+end
+App -> Browser : announce translated status
+note over Browser
+  Same DOM, hash and section IDs;
+  focus stays on the chosen button.
+end note
+@enduml

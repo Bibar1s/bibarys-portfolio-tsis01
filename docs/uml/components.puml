@@ -1,0 +1,28 @@
+@startuml
+skinparam componentStyle rectangle
+node "Visitor browser" {
+  component "index.html\nsemantic English fallback" as HTML
+  component "styles.css\nresponsive local layout" as CSS
+  component "app.js\nlanguage controller" as JS
+  component "motion.js\noptional reveals and navigation feedback" as Motion
+  component "locales.js\nkk / ru / en dictionaries" as Locales
+  database "localStorage\nportfolio-language only" as Storage
+}
+node "InfinityFree free hosting" {
+  artifact "htdocs/index.html + assets/" as Files
+}
+cloud "jsDelivr\nTailwind browser CDN" as CDN
+cloud "GitHub / LinkedIn\nexternal profiles" as Profiles
+HTML --> CSS
+JS --> HTML : textContent / metadata / lang
+JS --> Locales : reads copy
+Motion --> HTML : progressive visual enhancement
+JS --> Storage : optional preference
+Files --> HTML : HTTPS static resources
+CDN --> HTML : optional enhancement
+HTML --> Profiles : visitor follows links
+note bottom of Files
+  No backend, database, private uploads,
+  session, authentication or API keys.
+end note
+@enduml

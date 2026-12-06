@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-06T14:08:30.061Z",
+  "environment": "158.0.4370.61",
+  "channel": "msedge",
+  "baseURL": "http://127.0.0.1:4173",
+  "scope": "Local automation only; not human, screen-reader, hosted or WCAG certification evidence.",
+  "results": [
+    {
+      "id": "TC-01",
+      "name": "Home returns HTTP 200 and semantic content",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-02",
+      "name": "Education and previous school",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-03",
+      "name": "Six subjects and real portfolio artifact",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-04",
+      "name": "Career direction and interests",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-05",
+      "name": "Switch to kk, translate DOM and metadata",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-06",
+      "name": "Switch to ru, translate DOM and metadata",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-07",
+      "name": "Switch to en, translate DOM and metadata",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-08",
+      "name": "Every local anchor resolves",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-09",
+      "name": "Allowlisted HTTPS professional link targets",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-10",
+      "name": "Keyboard skip link, focus and language activation",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-11",
+      "name": "Reflow: 320, 375, 768, 1440 pixels in all languages",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-12",
+      "name": "Preference survives reload",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-13",
+      "name": "Unsupported stored language safely defaults to English",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-14",
+      "name": "Blocked localStorage does not break switching",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-15",
+      "name": "CDN failure preserves local layout and language switching",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-16",
+      "name": "JavaScript disabled retains complete English fallback",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-17",
+      "name": "Local assets respond and privacy boundaries hold",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-18",
+      "name": "Translation key parity and safe text insertion",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-19",
+      "name": "Reduced motion and minimum button target height",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-20",
+      "name": "Text-spacing override does not cause horizontal overflow",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-26",
+      "name": "Reduced motion disables scripted reveals and cancels active motion",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-27",
+      "name": "Scroll progress and active navigation reflect the contact section",
+      "result": "PASS"
+    },
+    {
+      "id": "TC-28",
+      "name": "Failed motion script leaves complete readable content and language switching",
+      "result": "PASS"
+    }
+  ]
+}

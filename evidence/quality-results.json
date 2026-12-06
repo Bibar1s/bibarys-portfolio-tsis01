@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-06T13:43:59.092Z",
+  "TC25": {
+    "contextPreserved": true,
+    "result": "PASS",
+    "scope": "Hash and button focus only; manual perception/scroll review pending"
+  },
+  "cdnHTTPStatus": 200,
+  "localPublicAssets": [
+    {
+      "file": "assets/app.js",
+      "bytes": 1638
+    },
+    {
+      "file": "assets/locales.js",
+      "bytes": 16399
+    },
+    {
+      "file": "assets/mark.svg",
+      "bytes": 195
+    },
+    {
+      "file": "assets/motion.js",
+      "bytes": 3607
+    },
+    {
+      "file": "assets/styles.css",
+      "bytes": 10964
+    },
+    {
+      "file": "index.html",
+      "bytes": 11084
+    }
+  ],
+  "totalLocalBytes": 43887,
+  "palette": [
+    {
+      "name": "Body ink",
+      "foreground": "#f5f7ef",
+      "background": "#101211",
+      "ratio": 17.4
+    },
+    {
+      "name": "Muted body",
+      "foreground": "#b9c2b4",
+      "background": "#101211",
+      "ratio": 10.24
+    },
+    {
+      "name": "Muted on card",
+      "foreground": "#b9c2b4",
+      "background": "#191d19",
+      "ratio": 9.29
+    },
+    {
+      "name": "Muted on hover",
+      "foreground": "#b9c2b4",
+      "background": "#232b1e",
+      "ratio": 7.97
+    },
+    {
+      "name": "Accent on card",
+      "foreground": "#d3fa6b",
+      "background": "#191d19",
+      "ratio": 14.34
+    },
+    {
+      "name": "Path text on gradient light end",
+      "foreground": "#c7d0c0",
+      "background": "#303d24",
+      "ratio": 7.26
+    },
+    {
+      "name": "Button text on lime",
+      "foreground": "#18200d",
+      "background": "#d3fa6b",
+      "ratio": 14.11
+    },
+    {
+      "name": "Direction body",
+      "foreground": "#304414",
+      "background": "#d3fa6b",
+      "ratio": 9
+    },
+    {
+      "name": "Focus on canvas",
+      "foreground": "#d3fa6b",
+      "background": "#101211",
+      "ratio": 15.81
+    },
+    {
+      "name": "Focus on card",
+      "foreground": "#d3fa6b",
+      "background": "#191d19",
+      "ratio": 14.34
+    }
+  ],
+  "note": "Palette ratios do not certify WCAG conformance. Hosted Lighthouse, human tests and launch remain pending."
+}

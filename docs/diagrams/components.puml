@@ -1,0 +1,48 @@
+@startuml
+title Component and architecture diagram
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Arial
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam ArrowColor #334F43
+skinparam LineColor #334F43
+skinparam roundcorner 10
+skinparam packageStyle rectangle
+skinparam componentBackgroundColor #EDF4E8
+skinparam componentBorderColor #476A3F
+skinparam usecaseBackgroundColor #EDF4E8
+skinparam usecaseBorderColor #476A3F
+skinparam noteBackgroundColor #FFF8D9
+skinparam noteBorderColor #9A8548
+skinparam sequenceParticipantBackgroundColor #EDF4E8
+skinparam sequenceParticipantBorderColor #476A3F
+skinparam sequenceLifeLineBorderColor #66766C
+skinparam dpi 160
+
+skinparam componentStyle rectangle
+node "Visitor browser" {
+  component "index.html\nsemantic English fallback" as HTML
+  component "styles.css\nresponsive local layout" as CSS
+  component "app.js\nlanguage controller" as JS
+  component "motion.js\noptional reveals and navigation feedback" as Motion
+  component "locales.js\nkk / ru / en dictionaries" as Locales
+  database "localStorage\nportfolio-language only" as Storage
+}
+node "InfinityFree free hosting" {
+  artifact "htdocs/index.html + assets/" as Files
+}
+cloud "jsDelivr\nTailwind browser CDN" as CDN
+cloud "GitHub / LinkedIn\nexternal profiles" as Profiles
+HTML --> CSS
+JS --> HTML : update DOM
+JS --> Locales : text
+Motion --> HTML : motion / navigation
+JS --> Storage : locale preference
+Files --> HTML : HTTPS resources
+CDN --> HTML : CDN script
+HTML --> Profiles : profile links
+note bottom of Files
+  No backend, database, private uploads,
+  session, authentication or API keys.
+end note
+@enduml
